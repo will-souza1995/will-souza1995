@@ -1,23 +1,76 @@
-## Olá! Eu sou o William Souza 🖐️
+<h1 align="center">👋 Olá! Eu sou o William Souza</h1>
 
-[![Linkdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/williamsouzadossantos/)
-[![Whatsapp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://web.whatsapp.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/will.souza.01)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/u/0/#inbox)
+<p align="center">
+  ☁️ Cloud & DevOps | 🐍 Python para automações | 🎮 Gamer Dev Raiz  
+</p>
 
-## Tecnologias que eu uso no meu dia
+<p align="center">
+  Sempre em evolução, um commit por vez 🚀
+</p>
 
-<div style="display: inline_block">
-  <img align="center" alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img align="center" alt="Azure" src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img align="center" alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img align="center" alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img align="center" alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-</div><br/><br/>
+---
 
+## 🧠 Sobre mim
 
-🌥️ Apaixonado por Cloud & DevOps | AWS & Azure ☁️
+Sou um profissional em constante evolução, com foco em **Cloud Computing (AWS & Azure)** e **Python para automações**.  
+Gosto de entender processos manuais e transformá-los em soluções automatizadas, eficientes e escaláveis.
 
-Profissional em constante evolução, com foco em cloud computing nas plataformas AWS e Azure. Meu objetivo é aplicar essas tecnologias para otimizar processos e criar soluções escaláveis, sempre visando a automação, integração contínua e entrega ágil. Com interesse crescente em DevOps, busco aprimorar minhas habilidades para contribuir de forma mais eficiente em ambientes de alta performance.
+Atualmente estou aprofundando meus estudos em **Python**, aplicando o aprendizado em exercícios práticos e projetos versionados aqui no GitHub.
 
-🔧 Sempre em busca de desafios técnicos e de crescimento profissional!
+---
+
+## 🛠️ Tecnologias & Ferramentas
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+---
+
+## 🎮 GitHub Activity (modo arcade ativado)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
+</p>
+
+> Representação visual da minha atividade e consistência no GitHub 🐍
+
+---
+
+## 📊 Estatísticas
+
+<p align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=will-souza1995&show_icons=true&theme=tokyonight&count_private=true"/>
+  <img height="160em" src="https://github-readme-streak-stats.herokuapp.com/?user=will-souza1995&theme=tokyonight"/>
+</p>
+
+---
+
+## 📌 Em foco atualmente
+- 🐍 Python para automações
+- ⚙️ Lógica de programação
+- ☁️ Cloud (AWS & Azure)
+- 🔁 Versionamento e boas práticas com Git/GitHub
+
+---
+
+## 📫 Onde me encontrar
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/williamsouzadossantos/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:williamsouza011995@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  🚀 Em constante aprendizado | 🎯 Foco em evolução real | 👾 Dev por paixão
+</p>
