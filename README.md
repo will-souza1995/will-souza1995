@@ -34,10 +34,10 @@ Atualmente estou aprofundando meus estudos em **Python**, aplicando o aprendizad
 ## 🎮 GitHub Activity (modo arcade ativado)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
+  <img src="https://github.com/abozanona/pacman-contribution-graph/raw/main/example.svg" alt="Pac-Man contribution graph"/>
 </p>
 
-> Representação visual da minha atividade e consistência no GitHub 🐍
+> Pac-Man devorando meus commits, um nível por vez 👾
 
 ---
 
