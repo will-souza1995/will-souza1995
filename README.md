@@ -1,34 +1,33 @@
 # 👋 Olá! Eu sou William Souza
 
-<p align="center">
-  <strong>IT Professional | AI Engineering in Progress</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>IT Professional | Transitioning to AI Engineering\</strong>
+\</p>
 
-<p align="center">
-  🤖 Agentic AI • Multi-Agent Systems • Automation • Cloud & DevOps
-</p>
+\<p align="center">   Agentic AI • Multi-Agent Systems • LLM Engineering • Automation • Cloud \</p>
 
-<p align="center">
-  Transformando experiência em TI em soluções inteligentes, um projeto de cada vez. 🚀
-</p>
+\<p align="center">   Construindo soluções inteligentes a partir de experiência real em tecnologia. 🚀 \</p>
 
 ---
 
 ## 🧠 Sobre mim
 
-Sou profissional de tecnologia com mais de **10 anos de experiência em TI**, atuando em áreas como suporte, operações, infraestrutura, automação e tecnologia em ambientes corporativos.
+Profissional de tecnologia com mais de **10 anos de experiência em TI**, construindo minha trajetória em áreas como suporte, operações, infraestrutura, automação e tecnologia em ambientes corporativos.
 
-Atualmente, estou direcionando minha carreira para **Engenharia de Inteligência Artificial**, cursando pós-graduação em Engenharia de IA pela **FIAP** e desenvolvendo projetos práticos para aprofundar meus conhecimentos.
+Atualmente, estou direcionando minha carreira para **Engenharia de Inteligência Artificial**, cursando pós-graduação em Engenharia de IA pela **FIAP** e desenvolvendo projetos práticos para transformar conhecimento em soluções reais.
 
-Tenho interesse especial em:
+Minha experiência em tecnologia me trouxe uma visão muito próxima dos desafios operacionais e de negócio. Hoje, busco aplicar essa experiência na construção de soluções baseadas em IA, combinando engenharia, automação e inteligência artificial.
 
-- 🤖 Engenharia de IA e sistemas multiagentes.
-- 🧠 LLMs, RAG e aplicações com IA generativa.
-- ⚙️ Automação de processos e integração de sistemas.
-- 📊 Observabilidade, avaliação e governança de aplicações de IA.
-- ☁️ Cloud Computing e infraestrutura para aplicações.
+Tenho especial interesse em:
 
-Acredito que a melhor forma de aprender é construir, testar, errar e evoluir. Por isso, utilizo este GitHub para documentar meus estudos e compartilhar projetos que representam minha evolução técnica.
+- 🤖 Sistemas multiagentes e arquiteturas agênticas.
+- 🧠 LLMs, RAG e IA generativa.
+- ⚙️ Automação inteligente e integração de sistemas.
+- 📊 Observabilidade, avaliação e confiabilidade de aplicações de IA.
+- 🔐 Segurança, governança e human-in-the-loop.
+- ☁️ Cloud Computing e infraestrutura.
+
+Este GitHub é meu espaço para documentar aprendizados, experimentar tecnologias e compartilhar projetos que representam minha evolução nessa jornada.
 
 ---
 
@@ -36,87 +35,81 @@ Acredito que a melhor forma de aprender é construir, testar, errar e evoluir. P
 
 ### 🤖 Olist Agents — Arquitetura Multiagente
 
-Projeto desenvolvido no contexto da pós-graduação em Engenharia de IA da FIAP.
+\<em>Projeto acadêmico desenvolvido durante a pós-graduação em Engenharia de IA da FIAP.\</em>
 
-Uma arquitetura multiagente voltada à análise de operações de marketplace, utilizando dados históricos públicos da Olist para apoiar decisões e automatizar análises de diferentes áreas do negócio.
+Uma arquitetura multiagente criada para explorar como agentes de IA podem apoiar decisões e análises operacionais em um cenário de marketplace, utilizando dados históricos públicos da Olist.
 
-**Agentes desenvolvidos:**
+**Arquitetura com três agentes de negócio:**
 
-- **Executivo:** recebe perguntas em linguagem natural, coordena os especialistas e consolida respostas.
-- **Logístico:** analisa pedidos em risco, atrasos e possíveis responsabilidades.
-- **Jornada do Cliente:** analisa avaliações negativas e identifica oportunidades de ação.
+- **Executivo:** atua como ponto de entrada, interpreta solicitações, coordena especialistas e consolida respostas.
+- **Logístico:** analisa pedidos em risco, atrasos e possíveis responsabilidades na operação logística.
+- **Jornada do Cliente:** investiga avaliações negativas, identifica problemas e propõe ações.
 
-O projeto também explora recursos de engenharia e confiabilidade para aplicações com IA, como RAG, guardrails, avaliação, observabilidade, auditoria e aprovação humana.
+Além dos agentes de negócio, o projeto explora mecanismos de engenharia para aumentar a confiabilidade e a governança da solução:
 
-**Tecnologias utilizadas:**
+- RAG híbrido com PostgreSQL, pgvector e busca textual.
+- Orquestração de agentes e chamadas de ferramentas.
+- Guardrails e validação de saídas estruturadas.
+- Avaliação, testes e simulações de Red Team.
+- Observabilidade com Langfuse e OpenTelemetry.
+- Auditoria, proteção de dados e aprovação humana.
+
+**Stack principal:**
 
 `Python` `OpenAI Agents SDK` `FastAPI` `PostgreSQL` `pgvector` `Langfuse` `OpenTelemetry` `Docker` `React`
 
-🔗 [Acessar repositório Olist Agents](https://github.com/will-souza1995/olist-agents)
+🔗 [**Explorar o projeto no GitHub**](https://github.com/will-souza1995/olist-agents)
+
+> Projeto experimental baseado em dados históricos públicos. Não representa uma integração com a operação real da Olist.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/pgvector-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Langfuse-000000?style=for-the-badge\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge\&logo=opentelemetry\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \</p>
 
 ---
 
-## 📚 Estudos e laboratórios
+## 📚 Outros projetos e laboratórios
 
-Além dos projetos principais, utilizo este espaço para praticar conceitos, experimentar tecnologias e registrar minha evolução.
+Além do projeto principal, utilizo este espaço para praticar, experimentar e consolidar conhecimentos:
 
-- 🐍 **Python Playground:** exercícios e fundamentos da linguagem.
-- 🔀 **Aprendizado Git:** práticas de versionamento e fluxo de trabalho.
-- 🤖 **Engenharia de IA:** experimentos com agentes, LLMs, RAG e automações.
+- 🐍 **[Python Playground](https://github.com/will-souza1995/python-playground):** exercícios e fundamentos de Python.
+- 🔀 **[Aprendizado Git](https://github.com/will-souza1995/aprendizado-git):** práticas de versionamento e fluxo de trabalho com Git.
 
 ---
 
-## 🎯 Em desenvolvimento
-
-Atualmente, meus estudos estão concentrados em:
+## 🎯 Atualmente em desenvolvimento
 
 - Engenharia de aplicações com IA generativa.
 - Arquiteturas multiagentes e orquestração.
-- Python aplicado a soluções reais.
+- Python aplicado à construção de soluções.
 - RAG, embeddings e bancos de dados vetoriais.
 - LLMOps, observabilidade e avaliação de agentes.
 - Segurança, governança e confiabilidade em aplicações de IA.
 
 ---
 
-## 📊 Minha atividade no GitHub
+## 📊 Atividade no GitHub
 
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=will-souza1995&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="160em" src="https://github-readme-streak-stats.herokuapp.com/?user=will-souza1995&theme=tokyonight&hide_border=true"/>
-</p>
+\<p align="center">
+&#x20; \<img height="160em" src="[https://github-readme-stats.vercel.app/api?username=will-souza1995&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=will-souza1995\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+&#x20; \<img height="160em" src="[https://github-readme-streak-stats.herokuapp.com/?user=will-souza1995&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=will-souza1995\&theme=tokyonight\&hide_border=true)"/>
+\</p>
 
 ---
 
 ## 📫 Vamos nos conectar?
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/williamsouzadossantos/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:williamsouza011995@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/williamsouzadossantos/](https://www.linkedin.com/in/williamsouzadossantos/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:williamsouza011995\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <strong>Em constante evolução. Construindo hoje as soluções que quero desenvolver amanhã. 🚀</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Aprendendo, construindo e evoluindo em direção à Engenharia de IA. 🚀\</strong>
+\</p>
